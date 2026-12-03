@@ -1,0 +1,369 @@
+{
+  "person": {
+    "name": "Yuval Zalicha",
+    "location": "Israel",
+    "email": "yuvalzalicha@gmail.com",
+    "website": "https://yuvalzalicha.github.io/",
+    "linkedin": "https://www.linkedin.com/in/yuvalzalicha",
+    "github": "https://github.com/Yuvalzalicha"
+  },
+  "headline": "Silicon Photonics & Intelligent Engineering Systems",
+  "summary": "My technical interests center on silicon photonics, CMOS chip design and layout, computational engineering and intelligent systems. I combine electromagnetic modeling and laboratory experience with quantum information research and the design and development of AI-enabled software. I am particularly interested in integrated photonics, electro-optical systems, characterization, engineering software, optical interconnects and the intersection of physical systems with computation and automation. My VLSI work includes CMOS circuit design and layout in Cadence Virtuoso, DRC/LVS, parasitic RC extraction and post-layout simulation.",
+  "education": {
+    "institution": "Bar-Ilan University",
+    "track": "Quantum Engineering",
+    "programs": [
+      {
+        "name": "B.Sc. in Electrical Engineering",
+        "average": 81,
+        "gpa": 81
+      },
+      {
+        "name": "B.Sc. in Physics",
+        "average": 82,
+        "gpa": 82
+      }
+    ],
+    "status": "Discipline-specific curricula completed in 2026. Degree conferral pending.",
+    "selected_coursework": [
+      {
+        "course": "Advanced Electro-Optics Laboratory",
+        "grade": 100
+      },
+      {
+        "course": "Quantum Machine Learning",
+        "grade": 99
+      },
+      {
+        "course": "Optical Communications",
+        "grade": 96
+      },
+      {
+        "course": "Advanced Quantum Information",
+        "grade": 96
+      },
+      {
+        "course": "Quantum Optics Laboratory",
+        "grade": 96
+      },
+      {
+        "course": "Foundations of Quantum Theory for Optical Technologies",
+        "grade": 96
+      },
+      {
+        "course": "Introduction to Quantum Computing",
+        "grade": 95
+      },
+      {
+        "course": "Optoelectronic Devices & Systems",
+        "grade": 94
+      },
+      {
+        "course": "B.Sc. Engineering Capstone",
+        "grade": 93
+      },
+      {
+        "course": "Light-Matter Interactions",
+        "grade": 93
+      },
+      {
+        "course": "Machine Learning",
+        "grade": 91
+      },
+      {
+        "course": "Signals & Systems",
+        "grade": 91
+      },
+      {
+        "course": "Python Programming",
+        "grade": 91
+      }
+    ]
+  },
+  "technical_areas": [
+    {
+      "id": "photonics-optics",
+      "label": "Photonics & Electro-Optics",
+      "summary": "Electromagnetic simulation, guided-wave devices, resonator physics, optical characterization and experimental systems.",
+      "work_ids": [
+        "PHY-01",
+        "LAB-01"
+      ]
+    },
+    {
+      "id": "vlsi-physical-design",
+      "label": "VLSI & ASIC Physical Design",
+      "summary": "Transistor-level CMOS IC design and layout, including an inverter and a seven-stage ring oscillator.",
+      "work_ids": []
+    },
+    {
+      "id": "quantum-simulation",
+      "label": "Quantum & Computational Research",
+      "summary": "Quantum information, quantum-circuit reliability, metrology, numerical modeling and machine learning.",
+      "work_ids": [
+        "QNT-01",
+        "QNT-02",
+        "QNT-03"
+      ]
+    },
+    {
+      "id": "ai-infrastructure",
+      "label": "AI & Systems Engineering",
+      "summary": "LLM applications, retrieval, agentic systems, software architecture, integration and evaluation.",
+      "work_ids": [
+        "SYS-01",
+        "OPS-01",
+        "INF-01",
+        "SYS-02",
+        "SYS-03",
+        "SYS-04",
+        "SYS-05",
+        "SYS-06"
+      ]
+    }
+  ],
+  "professional_experience": [
+    {
+      "role": "Independent Systems Engineering & AI Development",
+      "period": "2026-present",
+      "summary": "Led the architecture, development and integration of AI retrieval systems, stateful applications and web services. The work spans local inference, API integration, data persistence, automated testing and recovery."
+    }
+  ],
+  "technical_skills": {
+    "Photonics & instrumentation": [
+      "Tidy3D",
+      "eigenmode solvers",
+      "FDTD",
+      "waveguide modeling",
+      "optical resonators",
+      "LabVIEW",
+      "Cadence Virtuoso"
+    ],
+    "VLSI & physical design": [
+      "Cadence Virtuoso",
+      "CMOS IC layout",
+      "DRC/LVS",
+      "parasitic RC extraction",
+      "post-layout simulation",
+      "fundamentals of ASIC floorplanning, placement and routing"
+    ],
+    "Scientific computing": [
+      "Python",
+      "NumPy",
+      "pandas",
+      "Matplotlib",
+      "MATLAB",
+      "Qiskit",
+      "C/C++",
+      "Verilog"
+    ],
+    "AI & software systems": [
+      "LLM applications",
+      "retrieval-augmented generation",
+      "agentic systems",
+      "REST APIs",
+      "webhooks",
+      "automated testing"
+    ],
+    "Systems & integration": [
+      "TypeScript",
+      "Node.js",
+      "React",
+      "PostgreSQL",
+      "SQLite",
+      "Docker",
+      "Git/GitHub",
+      "Cloudflare",
+      "n8n"
+    ]
+  },
+  "selected_work": [
+    {
+      "id": "PHY-01",
+      "title": "Integrated Silicon Photonics: Electromagnetic Modeling and Device Analysis",
+      "context": "Academic engineering project",
+      "period": "2026",
+      "url": "https://yuvalzalicha.github.io/projects/#phy-01",
+      "overview": "I modeled how silicon waveguide geometry controls light confinement and transfer between neighboring guides.",
+      "summary": "Modeled silicon photonic structures using eigenmode analysis, finite-difference time-domain simulation and analytical models. Investigated modal confinement, polarization dependence, higher-order-mode cutoffs and evanescent coupling across strip and slot waveguides, directional couplers and optical resonators.",
+      "cv_group": "Academic projects"
+    },
+    {
+      "id": "LAB-01",
+      "title": "Experimental Electro-Optics and Optical Characterization",
+      "context": "Laboratory engineering",
+      "period": "2025-2026",
+      "url": "https://yuvalzalicha.github.io/projects/#lab-01",
+      "overview": "We measured how temperature affects a laser diode’s threshold and how long light takes to travel through an optical fiber.",
+      "summary": "Hands-on optical experimentation spanning semiconductor and gas lasers, electro-optical modulation, fiber coupling, interferometry and phase-sensitive measurement. Characterized laser diode behavior through current and temperature sweeps, threshold extraction, beam profiling, polarization and spectral analysis. Across five temperature settings, the fitted lasing threshold rose from 17.7 mA at 5 °C to 22.5 mA at 25 °C. We also characterized the acousto-optic modulator and estimated propagation delay through an optical fiber from calibrated measurements of the phase shift at three modulation frequencies.",
+      "cv_group": "Academic projects"
+    },
+    {
+      "id": "QNT-01",
+      "title": "Quantum-Circuit Reliability and Error Sensitivity",
+      "context": "Fourth-year B.Sc. Engineering Capstone (93)",
+      "period": "2026",
+      "url": "https://yuvalzalicha.github.io/projects/#qnt-01",
+      "qualification": "Collaborative research",
+      "overview": "Our GRAVITAS capstone examined how the location of a fault changes a quantum circuit’s output.",
+      "summary": "Co-authored a computational study of location-dependent quantum error sensitivity across quantum phase estimation, Deutsch-Jozsa and repetition-code architectures. The research compared the effects of deterministic and stochastic Pauli faults on information-bearing subsystems, using density-matrix simulation, reduced-state analysis and complementary similarity measures.",
+      "cv_group": "Academic projects"
+    },
+    {
+      "id": "QNT-02",
+      "title": "Quantum Metrology: Fisher Information and Precision Bounds",
+      "context": "Individual final research project",
+      "period": "2026",
+      "url": "https://yuvalzalicha.github.io/projects/#qnt-02",
+      "overview": "I compared how precisely independent and entangled probes can estimate a frequency under dephasing.",
+      "summary": "Developed a quantitative analysis of classical and quantum Fisher information in parameter estimation and quantum sensing. Compared product and GHZ probe architectures, derived precision bounds under independent dephasing and examined interrogation-time optimization under a fixed total sensing-time budget.",
+      "cv_group": "Academic projects"
+    },
+    {
+      "id": "QNT-03",
+      "title": "Variational Quantum Machine Learning: Encoding Geometry and Trainability",
+      "context": "Collaborative final research project",
+      "period": "2026",
+      "url": "https://yuvalzalicha.github.io/projects/#qnt-03",
+      "qualification": "Course grade: 99",
+      "overview": "We studied how encoding classical data as quantum states affects a classifier’s ability to learn.",
+      "summary": "Co-authored an investigation of data-encoding geometry and its relationship to gradient concentration, optimization and finite-size trainability in variational quantum classifiers. Contributed to research framing, literature analysis, experimental-design review and interpretation of numerical findings on gradient scaling, convergence and distinguishability. My co-author led the research idea and implementation for our report, “Controlled Non-Orthogonal Data Encoding as a Finite-Size Barren-Plateau Mitigation Strategy”. In the 14-qubit experiments with 50 strings per class, the orthogonal encoding was still behind after 30 epochs. With 100 strings per class, it reached the same training accuracy as the two faster nonorthogonal encodings.",
+      "cv_group": "Academic projects"
+    },
+    {
+      "id": "SYS-01",
+      "title": "GRAIL | Knowledge Retrieval & Intelligence Systems",
+      "context": "Independent systems development",
+      "period": "2026-present",
+      "url": "https://yuvalzalicha.github.io/projects/#sys-01",
+      "overview": "GRAIL explores how to retrieve source passages that support an AI-generated answer.",
+      "summary": "A search can find a passage that uses the right terms and still leave a question unanswered. In GRAIL, I study how an AI system selects evidence for an answer and how much of the surrounding text a reader needs to check the reasoning against the source.",
+      "cv_group": "Personal projects"
+    },
+    {
+      "id": "OPS-01",
+      "title": "Eddie OS | AI Platform & Intelligent Business Systems",
+      "context": "Independent systems development",
+      "period": "2026-present",
+      "url": "https://yuvalzalicha.github.io/projects/#ops-01",
+      "overview": "Eddie OS focuses on how people and AI agents share responsibility for recurring business tasks.",
+      "summary": "Eddie OS explores how agents can help people carry out recurring business tasks. I focus on the handoff between a person and an agent, especially when routine work reaches a decision that needs human judgment. The aim is for the person making that decision to see what has been done and what still needs their attention.",
+      "cv_group": "Personal projects"
+    },
+    {
+      "id": "INF-01",
+      "title": "Software Systems, Verification and Engineering Automation",
+      "context": "Independent systems development",
+      "period": "2026-present",
+      "url": "https://yuvalzalicha.github.io/projects/#inf-01",
+      "overview": "I built and tested workflows that connect web services, application backends and stored data.",
+      "summary": "I led the development and integration of production web and backend workflows, from data storage and automated validation through recovery and deployment. I built reusable checks for the steps between services. When a workflow stopped after saving part of a change, I checked both the data available to the next run and what a user would see when work resumed.",
+      "cv_group": "Personal projects"
+    },
+    {
+      "id": "SYS-02",
+      "title": "Personal OS",
+      "context": "Independent project",
+      "period": "",
+      "url": "https://yuvalzalicha.github.io/projects/#sys-02",
+      "summary": "Personal OS grew out of a recurring problem in my own work. When I return to a project after a break, a task list tells me what to do next but rarely explains why I chose that direction. I explore how to keep decisions, notes and open questions together so I can pick up the thread.",
+      "overview": "Personal OS explores how to preserve the reasoning behind a project decision when work resumes after a break.",
+      "cv_group": "Personal projects"
+    },
+    {
+      "id": "SYS-03",
+      "title": "TRIQUBIT",
+      "context": "Independent project",
+      "period": "",
+      "url": "https://yuvalzalicha.github.io/projects/#sys-03",
+      "summary": "TRIQUBIT explores how AI can support sustained research in quantum technologies. A researcher may revisit a calculation after a paper calls one of its assumptions into question. I’m interested in how a research environment can preserve the original question, the assumption that changed and the reasoning behind the next calculation.",
+      "overview": "In TRIQUBIT, I study how AI can help quantum researchers revisit the assumptions behind a calculation.",
+      "cv_group": "Personal projects"
+    },
+    {
+      "id": "SYS-04",
+      "title": "DeBoxed",
+      "context": "Independent project",
+      "period": "",
+      "url": "https://yuvalzalicha.github.io/projects/#sys-04",
+      "summary": "DeBoxed examines how the visual design of a web interface guides someone using it. A secondary action can draw the eye away from the action a visitor came to take. I explore how to turn observations like that into specific frontend changes whose effect a designer or engineer can judge on the page.",
+      "overview": "DeBoxed examines how the visual hierarchy of a web interface guides the actions people take.",
+      "cv_group": "Personal projects"
+    },
+    {
+      "id": "SYS-05",
+      "title": "IAS",
+      "context": "Independent project",
+      "period": "",
+      "url": "https://yuvalzalicha.github.io/projects/#sys-05",
+      "summary": "IAS explores how to evaluate a digital system independently. I start with a claim about what the system does, ask what an evaluator would need to observe and compare that evidence with the claim. The aim is a finding another person can examine and verify for themselves.",
+      "overview": "IAS asks what evidence an independent reviewer needs to verify a claim about a digital system.",
+      "cv_group": "Personal projects"
+    },
+    {
+      "id": "SYS-06",
+      "title": "UDGS",
+      "context": "Independent project",
+      "period": "",
+      "url": "https://yuvalzalicha.github.io/projects/#sys-06",
+      "summary": "An English technical term or a number can appear in the wrong place in a Hebrew sentence even when every character is present. UDGS examines document quality in cases like this. I focus on how structure and reading direction affect the meaning someone takes from the finished page.",
+      "overview": "UDGS addresses reading-order problems in technical documents that mix Hebrew, English and numbers.",
+      "cv_group": "Personal projects"
+    }
+  ],
+  "additional_academic_research": [
+    {
+      "id": "symmetry-aware-qnn",
+      "label": "Symmetry-Aware Quantum Neural Networks",
+      "context": "Research seminar material on equivariant architectures, physical symmetry, inductive bias, trainability and generalization, based on Nguyen et al., Theory for Equivariant Quantum Neural Networks, PRX Quantum (2024).",
+      "url": "https://yuvalzalicha.github.io/projects/#symmetry-aware-qnn"
+    },
+    {
+      "id": "relational-distillation",
+      "label": "Quantum Relational Knowledge Distillation",
+      "context": "Technical literature analysis of relational distillation, quantum feature maps, kernel geometry and representation transfer, based on published research.",
+      "url": "https://yuvalzalicha.github.io/projects/#relational-distillation"
+    },
+    {
+      "id": "quantum-networks",
+      "label": "Quantum Networks and Black-Hole Information Processing",
+      "context": "Individual final research paper comparing entanglement distribution, teleportation, quantum repeaters, scrambling and holographic quantum error correction through an information-theoretic perspective.",
+      "url": "https://yuvalzalicha.github.io/projects/#quantum-networks"
+    }
+  ],
+  "additional_information": {
+    "military_service": "Golani Reconnaissance Unit, IDF (2012-2015): infantry sniper and combat-team member; combat engineering and demolitions specialization.",
+    "languages": [
+      "Hebrew: native",
+      "English: professional working proficiency"
+    ]
+  },
+  "cv_editions": [
+    {
+      "label": "Photonics & Electro-Optics",
+      "url": "https://yuvalzalicha.github.io/assets/cv/yuval-zalicha-photonics.pdf?v=r5",
+      "revision": "R5"
+    },
+    {
+      "label": "AI & Software Systems",
+      "url": "https://yuvalzalicha.github.io/assets/cv/yuval-zalicha-ai-systems.pdf?v=r6",
+      "revision": "R6"
+    },
+    {
+      "label": "ASIC Physical Design & VLSI",
+      "url": "https://yuvalzalicha.github.io/assets/cv/yuval-zalicha-pd-vlsi.pdf?v=v8",
+      "revision": "V8"
+    }
+  ],
+  "public_sources": {
+    "profile": "https://yuvalzalicha.github.io/profile.html",
+    "cv": "https://yuvalzalicha.github.io/cv.html",
+    "selected_work": "https://yuvalzalicha.github.io/projects/",
+    "evidence": "https://yuvalzalicha.github.io/evidence.html",
+    "candidate_json": "https://yuvalzalicha.github.io/data/candidate-profile.json",
+    "candidate_markdown": "https://yuvalzalicha.github.io/data/candidate-profile.md",
+    "selected_work_json": "https://yuvalzalicha.github.io/data/project-atlas.json",
+    "selected_work_markdown": "https://yuvalzalicha.github.io/data/project-atlas.md"
+  },
+  "last_updated": "2026-12-03"
+}
